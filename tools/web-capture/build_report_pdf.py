@@ -115,7 +115,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFont("Body", 7.5)
     canvas.setFillColor(colors.HexColor("#5b6670"))
-    canvas.drawString(18 * mm, 10 * mm, "BetPawa Ghana: odds and payout transparency. PARTIAL report, 2026-12-31 UTC. No login, no bets.")
+    canvas.drawString(18 * mm, 10 * mm, "BetPawa Ghana: odds and payout transparency. Full report, 2026-12-31 UTC. No login, no bets.")
     canvas.drawRightString(A4[0] - 18 * mm, 10 * mm, f"page {doc.page}")
     canvas.restoreState()
 
@@ -124,7 +124,7 @@ def main():
     src = pathlib.Path(sys.argv[1])
     dst = pathlib.Path(sys.argv[2])
     doc = SimpleDocTemplate(str(dst), pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=18 * mm,
-                            title="BetPawa Ghana: odds and payout transparency (partial)", author="Arena agent")
+                            title="BetPawa Ghana: odds and payout transparency (full)", author="Arena agent")
     doc.build(render(src.read_text(encoding="utf-8")), onFirstPage=footer, onLaterPages=footer)
     print(f"wrote {dst} ({dst.stat().st_size} bytes)")
 

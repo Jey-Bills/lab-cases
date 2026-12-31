@@ -38,3 +38,43 @@ Scope: public pages only. No login, no bets. Session tokens, cookies, and person
 - Phase 3 (published rules) and the bonus-cap conflict: resolved from the operator's page (EV-P-004). The per-leg formula is not published.
 - Phases 1, 2, 4, 5: not answered. Capture blocked by access controls; odds prices absent from fetchable text.
 - Report: reports/betpawa/report.md and report.pdf (PDF built offline with reportlab).
+
+## Final status: capture succeeded, Phases 1-5 answered (2026-12-31 19:48 UTC)
+
+The pipeline was moved to `Jey-Bills/lab-cases` (this repo) as instructed. The workflow
+`web-capture-lab` was merged to `main` via PR #1 so GitHub's Actions workflow index could
+see it (a repository setting change via PATCH returned HTTP 403), then one capture of
+`https://www.betpawa.com.gh` was dispatched: run `53027671809`, 150 s window, no login,
+no bets. It succeeded; the `captures` branch commit `0a5762b928c7e9bf63654cc3654872032a2408ba`
+contains `runs/53027671809-1` with 156 files, all SHA-256 verified (EV-C-001).
+
+- **Phase 1 (FULL).** All 64 unique displayed prices (78 tokens) in the DOM snapshot match
+  exactly, to two decimals, the doubles in two server protobuf responses
+  (`events/lists/by-queries`, `combo-cards/list`). No browser-side price computation or
+  extra rounding is observed (EV-C-002).
+- **Phase 2 (FULL).** Implied probabilities and margins computed for 26 priced markets
+  across 18 events. Standard football `1X2 | Full Time` overround 1.832%-2.124% across
+  five Championship games; `1X2 1UP` 29.346%-40.112%; `1X2 2UP` 3.851%-4.316%;
+  eFootball 1X2 14.659%-15.104%; basketball moneyline 4.167%-10.421%; tennis match
+  winner 6.783%-7.344%. Server-supplied `winProbability` values sum to 1.000 for the
+  1X2 markets and explain the event-page percentages in EV-P-002 (EV-C-003).
+- **Phase 3 (FULL, resolved bonus conflict preserved).** EV-P-004 remains the primary
+  source for the 1250% at 60 legs / 1.20 minimum odds rules and the resolution of the
+  500% claim in EV-P-003. The capture adds the client configuration
+  (`brand-component-data`) with the complete 1-60 leg `maxMultiplier` table (13.5 at
+  60 legs = 1250%; no 500% cap) and the v6 `DynamicBonusCalculator` JS algorithm
+  showing browser-side bonus computation from prices, server probabilities and EV
+  giveback parameters (EV-C-004).
+- **Phase 4 (FULL).** 259 requests, 8 hosts: 1 first-party, 7 third-party (Google
+  Tag Manager GTM-TWK49GS, GA4 G-81NDDTKQDC, Google Ads 342114372, DoubleClick,
+  Sentry 4509988594384896). GA4 receives page URL/title, viewport, locale,
+  user-agent fields, release/theme/language/feature flags and login state; no account
+  or payment data was sent because no login occurred (EV-C-005).
+- **Phase 5 (FULL for the observed window).** 16 innerText snapshots over 159 s are
+  byte-identical; no repeated odds request and no WebSocket frames. Zero observed odds
+  movement on the homepage in this window. Live/event pages were not observed.
+
+Caveats: server-side price-setting inputs are not observable; no bet was placed, so
+server-side bonus recomputation at settlement is unverified; the runner's detected
+country was US (GA4 `ep.bp_country`), so geolocation-specific behaviour may differ
+from a Ghana visitor. Full write-up: `betpawa/report.md` and `betpawa/report.pdf`.
