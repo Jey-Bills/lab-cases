@@ -1,0 +1,4 @@
+493e3f0f3b98de97c251c73e5b56688add313812dd4ae5412d56422e5463d920  reports/betpawa/evidence/EV-P-001-homepage.md
+d46fc22d9411e71929a856f23e4f6b52c0ccff10796258b7ed712c7c6392b357  reports/betpawa/evidence/EV-P-002-event-millwall-wolves.md
+ab65b649ff1a32bf959b04bf44c616563a1b0efab2794ca82399e57e8bb92249  reports/betpawa/evidence/EV-P-003-third-party-promo-terms.md
+0b1d57df6a997e404cb7051e30b35bdf49cf6f10e9a99aabf7baf32eca9bbe4b  reports/betpawa/evidence/EV-P-004-win-bonus-terms.md
