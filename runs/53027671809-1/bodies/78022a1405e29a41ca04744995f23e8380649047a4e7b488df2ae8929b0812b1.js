@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="0db88c24-7790-5f3e-ad04-518246644f4d")}catch(e){}}();
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[22278],{35660:(_,e,s)=>{"use strict";s.r(e),s.d(e,{default:()=>t});var u=s(54954),n=s(23394),o=s(70577),r=s(20605);const t=n.memo(()=>(0,u.jsx)(o.h,{lobbyType:r.oG.VIRTUALS}))},56608:(_,e,s)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/virtual-lobby",function(){return s(35660)}])}},_=>{_.O(0,[32646,87526,94130,3774,32969,76182,40895,44697,15042,99096,12315,90636,18226,38792],()=>_(_.s=56608));var e=_.O();_N_E=e}]);
+//# debugId=0db88c24-7790-5f3e-ad04-518246644f4d

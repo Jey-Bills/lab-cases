@@ -1,0 +1,50 @@
+[
+ {
+  "host": "www.betpawa.com.gh",
+  "first_party": true,
+  "requests": 247,
+  "bytes": 7829726
+ },
+ {
+  "host": "www.google.com",
+  "first_party": false,
+  "requests": 4,
+  "bytes": 42
+ },
+ {
+  "host": "o318738.ingest.us.sentry.io",
+  "first_party": false,
+  "requests": 2,
+  "bytes": 4
+ },
+ {
+  "host": "analytics.google.com",
+  "first_party": false,
+  "requests": 2,
+  "bytes": 0
+ },
+ {
+  "host": "www.googletagmanager.com",
+  "first_party": false,
+  "requests": 1,
+  "bytes": 723096
+ },
+ {
+  "host": "googleads.g.doubleclick.net",
+  "first_party": false,
+  "requests": 1,
+  "bytes": 6575
+ },
+ {
+  "host": "stats.g.doubleclick.net",
+  "first_party": false,
+  "requests": 1,
+  "bytes": 0
+ },
+ {
+  "host": "ad.doubleclick.net",
+  "first_party": false,
+  "requests": 1,
+  "bytes": 0
+ }
+]

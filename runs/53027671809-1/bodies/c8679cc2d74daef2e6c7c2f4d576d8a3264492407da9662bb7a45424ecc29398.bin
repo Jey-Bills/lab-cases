@@ -1,0 +1,30 @@
+window.APP_CONFIG = {
+  sentry: {
+    dsn: 'https://7dbd827f7c2773299b99ce1c442758d5@o318738.ingest.us.sentry.io/4509988594384896',
+    environment: 'production',
+    sampleRate: 0.1,
+    tracesSampleRate: 0.1,
+    release: '3.13.22',
+    enabled: true,
+    debug: false,
+    enableLogs: true
+  },
+  turnstile: {
+    siteKey: '0x4AAAAAAACPCDJy5S2_QFTr'
+  },
+  firebase: {
+    apiKey: 'AIzaSyAYoNFpEfI44t9T-SMg_THZgP8Mc5iuwNA',
+    authDomain: 'betpawa-firebase-web.firebaseapp.com',
+    projectId: 'betpawa-firebase-web',
+    storageBucket: 'betpawa-firebase-web.firebasestorage.app',
+    messagingSenderId: '559534940926',
+    appId: '1:559534940926:web:99ded9de507365be8b3baf',
+    vapidKey: 'BGkAn84BV97mRekGg7NKla0ANRVdA-GXokZu0w13LrC2oAF67Y2SLlt5E_Po2pHACunEilsaDtO9zWL54OHWo_U'
+  },
+  pawapass: {
+    publicKey: ''
+  },
+  translations: {
+    previewBaseUrl: ""
+  }
+};

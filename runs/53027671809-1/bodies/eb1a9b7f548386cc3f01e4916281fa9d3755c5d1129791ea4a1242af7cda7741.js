@@ -1,0 +1,4 @@
+"use strict";
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="3ef05444-3bbb-5396-bac7-3f89bae4e271")}catch(e){}}();
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5691],{5691:(e,r,a)=>{a.r(r),a.d(r,{ServiceWorkerRegistration:()=>s});var c=a(23394);const t=()=>((0,c.useEffect)(()=>{"serviceWorker"in navigator&&navigator.serviceWorker.register("/service-worker.js",{scope:"/",updateViaCache:"none"}).then(e=>{setInterval(()=>{e.update().catch(e=>{console.warn("[SW] Update check failed:",e)})},36e5)}).catch(e=>{console.error("[SW] Registration failed:",e)})},[]),null),s=c.memo(t)}}]);
+//# debugId=3ef05444-3bbb-5396-bac7-3f89bae4e271

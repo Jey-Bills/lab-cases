@@ -1,0 +1,23 @@
+{
+ "target": "https://www.betpawa.com.gh",
+ "final_url": "https://www.betpawa.com.gh/",
+ "started": "2026-12-31T19:45:39.048+00:00",
+ "ended": "2026-12-31T19:48:18.517+00:00",
+ "capture_seconds": 150,
+ "http_status": 200,
+ "error": null,
+ "blocked": false,
+ "chromium": "161.0.8219.4",
+ "playwright": "1.66.1",
+ "har_entries": 259,
+ "distinct_hosts": 8,
+ "body_files": 132,
+ "websocket_frames": 0,
+ "snapshots": 16,
+ "redaction": {
+  "headers": "cookie, set-cookie, authorization, token, session, secret, api-key, csrf, xsrf, auth",
+  "query_params": "token, session, secret, key, auth, sid, password, msisdn, phone, email, user, customer, account",
+  "json_keys": "token, session, secret, password, msisdn, phone, email, mobile, customer, userid, account id, bvn, dob, birth, address, ip",
+  "scope": "HAR headers/cookies/query, JSON response and request bodies, websocket JSON. JavaScript bundles and HTML are stored unmodified."
+ }
+}

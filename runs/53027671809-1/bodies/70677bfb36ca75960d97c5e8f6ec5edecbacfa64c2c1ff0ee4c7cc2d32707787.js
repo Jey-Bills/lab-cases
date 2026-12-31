@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="eb39aae9-0552-5373-bb35-7a32219c73b4")}catch(e){}}();
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[29029,63312],{2824:(e,n,t)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/events/live",function(){return t(98534)}])},98534:(e,n,t)=>{"use strict";t.r(n),t.d(n,{default:()=>v});var s=t(54954),r=t(23394),u=t(17283),_=t(83389);function o(){return(0,s.jsx)(_.s,{sportEventFilters:!0,eventType:u.Bx.LIVE,eventTypeForQuery:u.Bx.LIVE,eventCountsType:u.rE.live})}const v=r.memo(o)}},e=>{e.O(0,[51492,13052,13419,43927,12337,72985,78308,69481,72818,74819,11352,44174,65350,44697,15042,99096,12315,90636,18226,38792],()=>e(e.s=2824));var n=e.O();_N_E=n}]);
+//# debugId=eb39aae9-0552-5373-bb35-7a32219c73b4
